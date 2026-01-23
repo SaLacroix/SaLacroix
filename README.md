@@ -20,8 +20,8 @@ Hoje, busco transformar essa paixão em conhecimento técnico, soluções reais,
 ## Jogo do número secreto: https://github.com/samuelvieiracode/jogo_do_numero_secreto
 Um jogo simples onde o objetivo é o usuário acertar um número gerado aleatóriamente.
 
-## Projeto Cinema: https://github.com/samuelvieiracode/projeto-cinema
-Um E-commerce de um cinema (ficticio), onde o usuário podera fazer compras de ingressos e comidas.
+## Projeto ONG Coração D'Água: (https://github.com/samuelvieiracode/ong-coracao-dagua)
+Um site de uma ONG (ficticia), onde seu objetivo principal é preservar a vida marinha.
 
 
 <!--
